@@ -30,7 +30,7 @@ src/app/
 
 ## 🔌 Back end
 Works against a REST API for gifts, donors, purchases and the lottery.
-The same domain is also implemented as a full microservices system: **[doker_project_AI](https://github.com/leahlevovitz/doker_project_AI)**.
+The same domain is also implemented as a full microservices system: **[docker_project_AI](https://github.com/leahlevovitz/docker_project_AI)**.
 
 ## 🚀 Run locally
 ```bash
@@ -38,6 +38,10 @@ npm install
 ng serve
 ```
 Open **http://localhost:4200**.
+
+## 💡 What I learned
+- Keeping all HTTP calls in services and the domain types in `models/` keeps components focused on the UI, and made it clear what the back end has to provide when I later rebuilt it as microservices.
+- Admin and buyer flows share the same data but need different screens and permissions, so routing and roles have to be planned before the components.
 
 ---
 👩‍💻 Built by **Leah Levovitz** · [GitHub](https://github.com/leahlevovitz)
