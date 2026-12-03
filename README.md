@@ -39,9 +39,5 @@ ng serve
 ```
 Open **http://localhost:4200**.
 
-## 💡 What I learned
-- Keeping all HTTP calls in services and the domain types in `models/` keeps components focused on the UI, and made it clear what the back end has to provide when I later rebuilt it as microservices.
-- Admin and buyer flows share the same data but need different screens and permissions, so routing and roles have to be planned before the components.
-
 ---
 👩‍💻 Built by **Leah Levovitz** · [GitHub](https://github.com/leahlevovitz)
